@@ -6,6 +6,8 @@ Feito no SGBDR mySQL, versão 8, originalmente construído usando o DBeaver.
 - DDL -> https://github.com/MatheusLadeiras/Projeto-Integrador-2---Marketplace-de-Hardware/blob/main/marketplaceDeHardwareDDL.sql
 - DML -> https://github.com/MatheusLadeiras/Projeto-Integrador-2---Marketplace-de-Hardware/blob/main/marketplaceDeHardwareDML.sql
 - Scripts NoSQL -> https://github.com/MatheusLadeiras/Projeto-Integrador-2---Marketplace-de-Hardware/tree/main/Scripts%20NOSQL
+- Protótipo funcional -> XXXXXXXXXX
+- Documento do projeto -> https://github.com/MatheusLadeiras/Projeto-Integrador-2---Marketplace-de-Hardware/blob/main/Documento_PI2-Completo.pdf
 
  Diagrama da estrutura física dos dados: <img width="901" height="825" alt="image" src="https://github.com/user-attachments/assets/7533cb06-d141-4f89-8337-7fd8905daa68" />
 
